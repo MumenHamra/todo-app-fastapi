@@ -1,6 +1,6 @@
 fastapi
 uvicorn
 jinja2
-sqlalchemy لتنظيم التعامل مع الجداول والبيانات
-psycopg[binary] ليكون برنامج الاتصال بين Python وPostgreSQL
-python-dotenv  لحفظ معلومات قاعدة البيانات خارج الكود
+sqlalchemy
+psycopg[binary] 
+python-dotenv
