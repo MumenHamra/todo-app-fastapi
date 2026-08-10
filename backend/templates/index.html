@@ -10,14 +10,14 @@
     <div>
     <h1>Todo App</h1>
     </div>
-    <div>
-        <input type="text" id="taskInput" placeholder="Enter a task"/>
-    </div>
-    <div>
-    <button id="addBtn">Add Task</button>
-    </div>
-    <p id="result">No Message</p>
-    
-    <script src="/static/script.js"></script>
+    <form id="taskForm" novalidate>
+        <input type="text" id="taskInput" placeholder="Enter a task" maxlength="255" required/>
+        <button id="addBtn" type="submit">Add Task</button>  
+    </form>
+    <!-- <p id="result">No Message</p> -->
+    <p id="result"></p>
+
+    <ul id="taskList"></ul>
+    <script src="/static/script.js?v=4"></script>
 </body>
-</html> 
+</html>

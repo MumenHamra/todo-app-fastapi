@@ -9,3 +9,14 @@ button{
     color: rgb(230, 87, 87);
     background-color: beige;
 }
+
+#taskList li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+#taskList li.completed span {
+    text-decoration: line-through;
+    color: gray;
+}
